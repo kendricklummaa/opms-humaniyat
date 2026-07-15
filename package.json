@@ -1,0 +1,16 @@
+{
+  "name": "opms-lab",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build:client": "npm run build --workspace client",
+    "build": "npm run build:client",
+    "start": "npm run start --workspace server",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server"
+  }
+}
